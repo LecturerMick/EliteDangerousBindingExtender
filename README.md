@@ -1,4 +1,4 @@
-# EliteBindingExtender  
+# Elite Dangerous Binding Extender  
 A simple windows app that allows you to add a thrid keybind to Elite Dangerous.   
 Helps those with multiple input options.  
 
